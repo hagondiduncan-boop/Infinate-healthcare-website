@@ -985,17 +985,20 @@
                         </div>
 
                         <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                            <input type="hidden" name="subject" value="New website message - InfiniteCare">
+                            <input type="hidden" name="from_name" value="InfiniteCare Website">
                             <div>
                                 <label class="block text-sm font-semibold text-slate-700 mb-1">Full Name</label>
-                                <input type="text" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
+                                <input type="text" name="name" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold text-slate-700 mb-1">Email Address</label>
-                                <input type="email" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
+                                <input type="email" name="email" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold text-slate-700 mb-1">Service Needed</label>
-                                <select class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
+                                <select name="service" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary">
                                     <option>General Inquiry</option>
                                     <option>Functional Assessment</option>
                                     <option>Physiotherapy / Occupational Therapy</option>
@@ -1005,7 +1008,7 @@
                             </div>
                             <div>
                                 <label class="block text-sm font-semibold text-slate-700 mb-1">Message</label>
-                                <textarea rows="4" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                                <textarea name="message" rows="4" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
                             </div>
                             <button type="submit" class="w-full py-3 bg-primary hover:bg-primaryDark text-white font-bold rounded-xl shadow transition">Send Message</button>
                         </form>
@@ -1026,14 +1029,17 @@
             <p class="text-xs text-slate-500 mb-6">Schedule a initial consultation or rehabilitation therapy session with our specialists.</p>
             
             <form onsubmit="handleTherapyBooking(event)" class="space-y-4">
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                <input type="hidden" name="subject" value="New THERAPY BOOKING request">
+                <input type="hidden" name="from_name" value="InfiniteCare Website">
                 <div>
                     <label class="block text-xs font-semibold text-slate-700 mb-1">Patient Name</label>
-                    <input type="text" required placeholder="Full name of child or adult" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                    <input type="text" name="patient_name" required placeholder="Full name of child or adult" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label class="block text-xs font-semibold text-slate-700 mb-1">Therapy Type</label>
-                        <select class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                        <select name="therapy_type" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                             <option>Physiotherapy</option>
                             <option>Occupational Therapy</option>
                             <option>Speech Therapy</option>
@@ -1042,12 +1048,12 @@
                     </div>
                     <div>
                         <label class="block text-xs font-semibold text-slate-700 mb-1">Preferred Date</label>
-                        <input type="date" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                        <input type="date" name="preferred_date" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                     </div>
                 </div>
                 <div>
                     <label class="block text-xs font-semibold text-slate-700 mb-1">Contact Phone</label>
-                    <input type="tel" required placeholder="+254 7XX XXX XXX" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                    <input type="tel" name="phone" required placeholder="+254 7XX XXX XXX" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                 </div>
                 <button type="submit" class="w-full py-3 bg-secondary hover:bg-secondaryDark text-white font-bold rounded-xl shadow-md transition">Confirm Appointment Request</button>
             </form>
@@ -1070,13 +1076,16 @@
             </div>
 
             <form onsubmit="handleDonateSubmit(event)" class="space-y-4">
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                <input type="hidden" name="subject" value="New DONATION pledge">
+                <input type="hidden" name="from_name" value="InfiniteCare Website">
                 <div>
                     <label class="block text-xs font-semibold text-slate-700 mb-1">Donor Name</label>
-                    <input type="text" placeholder="Your Name or Organization" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                    <input type="text" name="donor_name" placeholder="Your Name or Organization" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                 </div>
                 <div>
                     <label class="block text-xs font-semibold text-slate-700 mb-1">Pledge Amount (KES)</label>
-                    <input type="number" placeholder="500, 1000, 5000..." required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
+                    <input type="number" name="pledge_amount_kes" placeholder="500, 1000, 5000..." required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-primary">
                 </div>
                 <button type="submit" class="w-full py-3 bg-accentYellow hover:bg-amber-500 text-slate-900 font-extrabold rounded-xl shadow-md transition">Submit Support Pledge</button>
             </form>
@@ -1321,16 +1330,47 @@
             document.getElementById('donate-modal').classList.add('hidden');
         }
 
-        function handleTherapyBooking(e) {
-            e.preventDefault();
-            alert('Therapy booking request submitted successfully! Our clinical team will reach out to confirm your session.');
-            closeTherapyModal();
+        // Sends a form's fields to Web3Forms, which emails them to you
+        async function sendToWeb3Forms(form) {
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(Object.fromEntries(new FormData(form)))
+            });
+            const result = await response.json();
+            return result.success;
         }
 
-        function handleDonateSubmit(e) {
+        async function handleTherapyBooking(e) {
             e.preventDefault();
-            alert('Thank you for your generous pledge support! We have registered your details.');
-            closeDonateModal();
+            const form = e.target;
+            try {
+                if (await sendToWeb3Forms(form)) {
+                    alert('Therapy booking request submitted successfully! Our clinical team will reach out to confirm your session.');
+                    form.reset();
+                    closeTherapyModal();
+                } else {
+                    alert('Sorry, your request could not be sent. Please call +254 722 758 049.');
+                }
+            } catch (err) {
+                alert('Sorry, your request could not be sent. Please call +254 722 758 049.');
+            }
+        }
+
+        async function handleDonateSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            try {
+                if (await sendToWeb3Forms(form)) {
+                    alert('Thank you for your generous pledge support! We have registered your details.');
+                    form.reset();
+                    closeDonateModal();
+                } else {
+                    alert('Sorry, your pledge could not be sent. Please call +254 722 758 049.');
+                }
+            } catch (err) {
+                alert('Sorry, your pledge could not be sent. Please call +254 722 758 049.');
+            }
         }
 
         // Lightbox Popup Logic
@@ -1364,14 +1404,23 @@
             openLightbox(activeLightboxIdx);
         }
 
-        function handleFormSubmit(event) {
+        async function handleFormSubmit(event) {
             event.preventDefault();
+            const form = document.getElementById('contact-form');
             const alertBox = document.getElementById('contact-alert');
-            alertBox.classList.remove('hidden');
-            document.getElementById('contact-form').reset();
-            setTimeout(() => {
-                alertBox.classList.add('hidden');
-            }, 5000);
+            try {
+                if (await sendToWeb3Forms(form)) {
+                    alertBox.classList.remove('hidden');
+                    form.reset();
+                    setTimeout(() => {
+                        alertBox.classList.add('hidden');
+                    }, 5000);
+                } else {
+                    alert('Sorry, your message could not be sent. Please email us directly.');
+                }
+            } catch (err) {
+                alert('Sorry, your message could not be sent. Please email us directly.');
+            }
         }
 
         // Pause the hero carousel while the user is interacting with it.
